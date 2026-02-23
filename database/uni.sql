@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Feb 18, 2026 at 07:37 PM
+-- Generation Time: Feb 23, 2026 at 05:13 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -92,8 +92,13 @@ CREATE TABLE `program` (
 --
 
 INSERT INTO `program` (`ProgramID`, `DepartmentID`, `Program_Name`, `Degree_level`, `Duration_years`, `Start_year`, `Status`) VALUES
-('PGID-0001', 'DID-0005', 'BSc Computer Science', 'Bachelor', 4, '2020', 'Active'),
-('PGID-0002', 'DID-0005', 'MSc Computer Science', 'Master', 2, '2022', 'Inactive');
+('PGID-0001', 'DID-0005', 'Bachelor of Computer Science', 'Bachelor', 3, '2020', 'Active'),
+('PGID-0002', 'DID-0005', 'Master of Computer Science', 'Master', 2, '2022', 'Active'),
+('PGID-0003', 'DID-0002', 'Master of Business Administration', 'Master', 2, '2022', 'Inactive'),
+('PGID-0004', 'DID-0002', 'Bachelor of Business Administration', 'Bachelor', 4, '2022', 'Inactive'),
+('PGID-0005', 'DID-0005', 'Diploma in Computer Science', 'Diploma', 2, '2020', 'Active'),
+('PGID-0006', 'DID-0005', 'Doctor of Philosophy in Computer Science', 'PhD', 2, '2020', 'Inactive'),
+('PGID-0007', 'DID-0002', 'Diploma of Business Administration', 'Diploma', 1, '2022', 'Active');
 
 -- --------------------------------------------------------
 
@@ -126,13 +131,27 @@ INSERT INTO `role` (`RoleID`, `Role`, `Status`) VALUES
 CREATE TABLE `semester` (
   `SemesterID` varchar(10) NOT NULL,
   `ProgramID` varchar(10) NOT NULL,
-  `Semester_no` tinyint(4) NOT NULL,
-  `Name` varchar(10) NOT NULL,
+  `Intake_type` varchar(10) NOT NULL,
+  `Intake_name` varchar(15) NOT NULL,
+  `Semester` tinyint(4) NOT NULL,
+  `Semester_name` varchar(10) NOT NULL,
   `Academic_year` varchar(10) NOT NULL,
   `Start_date` date NOT NULL,
   `End_date` date NOT NULL,
   `Status` varchar(10) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `semester`
+--
+
+INSERT INTO `semester` (`SemesterID`, `ProgramID`, `Intake_type`, `Intake_name`, `Semester`, `Semester_name`, `Academic_year`, `Start_date`, `End_date`, `Status`) VALUES
+('SMID-0001', 'PGID-0005', 'Fall', 'Fall 2024', 1, 'Semester 1', '2024-2025', '2024-09-01', '2024-12-20', 'Completed'),
+('SMID-0002', 'PGID-0005', 'Fall', 'Fall 2024', 2, 'Semester 2', '2024-2025', '2025-01-10', '2025-05-15', 'Completed'),
+('SMID-0003', 'PGID-0005', 'Fall', 'Fall 2024', 3, 'Semester 3', '2025-2026', '2025-09-01', '2025-12-20', 'Completed'),
+('SMID-0004', 'PGID-0005', 'Fall', 'Fall 2024', 4, 'Semester 4', '2025-2026', '2026-01-10', '2026-05-15', 'Ongoing'),
+('SMID-0005', 'PGID-0007', 'Spring', 'Spring 2026', 1, 'Semester 1', '2026-2027', '2026-02-01', '2026-05-31', 'Cancelled'),
+('SMID-0006', 'PGID-0006', 'Fall', 'Fall 2026', 1, 'Semester 1', '2026-2027', '2026-09-10', '2027-01-20', 'Cancelled');
 
 -- --------------------------------------------------------
 
