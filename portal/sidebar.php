@@ -20,6 +20,17 @@
           </a>
         </li>
 
+        <!-- Form -->
+        <li class="dropdown">
+          <a href="javascript:;" class="dropdown-toggle">
+            <span class="micon dw dw-edit-2"></span>
+            <span class="mtext">Forms</span>
+          </a>
+          <ul class="submenu">
+            <li><a href="role.php">Role Register</a></li>
+          </ul>
+        </li>
+
         <!-- Member -->
         <li class="dropdown">
           <a href="javascript:;" class="dropdown-toggle">
