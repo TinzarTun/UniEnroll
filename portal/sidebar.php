@@ -31,6 +31,7 @@
             <li><a href="faculties.php">Faculties Register</a></li>
             <li><a href="department.php">Department Register</a></li>
             <li><a href="program.php">Program Register</a></li>
+            <li><a href="semester.php">Semester Register</a></li>
           </ul>
         </li>
 
