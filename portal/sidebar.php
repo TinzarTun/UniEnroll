@@ -29,6 +29,7 @@
           <ul class="submenu">
             <li><a href="role.php">Role Register</a></li>
             <li><a href="faculties.php">Faculties Register</a></li>
+            <li><a href="department.php">Department Register</a></li>
           </ul>
         </li>
 
