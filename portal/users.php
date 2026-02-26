@@ -52,7 +52,10 @@
                         </div>
                     </div>
 
-                    
+                    <form action="users.php" method="post">
+                        <input type="hidden" name="txtUID" value="<?php echo AutoID('users', 'UsersID', 'UID-', 4) ?>">
+                        
+                    </form>
                 </div>
                 <!-- Users Form End -->
             </div>
