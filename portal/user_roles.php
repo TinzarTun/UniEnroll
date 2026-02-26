@@ -39,6 +39,27 @@
                     </div>
                 </div>
                 <!-- Page Header End -->
+
+                <!-- Users Form Start -->
+                <div class="pd-20 card-box mb-30">
+                    <div class="clearfix">
+                        <div class="pull-left">
+                            <h4 class="text-blue h4">Registration Form</h4>
+                            <p class="mb-30">Please fill users information</p>
+                        </div>
+                        <div class="pull-right">
+                            <a href="users_list.php" class="btn btn-primary btn-sm scroll-click" role="button"><i class="icon-copy ti-angle-double-left"></i></a>
+                        </div>
+                    </div>
+
+                    <form action="user_roles.php" method="post">
+                        <div class="form-group">
+                            <label>Username</label>
+                            <input class="form-control" type="text" name="txtname" placeholder="Username" required>
+                        </div>
+                    </form>
+                </div>
+                <!-- Users Form End -->
             </div>
 
             <?php include('footer.php'); ?>
