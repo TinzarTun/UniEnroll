@@ -54,7 +54,10 @@
 
                     <form action="users.php" method="post">
                         <input type="hidden" name="txtUID" value="<?php echo AutoID('users', 'UsersID', 'UID-', 4) ?>">
-                        
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input class="form-control" type="email" name="txtemail" placeholder="Email" required>
+                        </div>
 
                         <div class="clearfix">
                             <div class="pull-left">
