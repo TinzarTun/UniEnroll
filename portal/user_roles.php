@@ -57,6 +57,11 @@
                             <label>Username</label>
                             <input class="form-control" type="text" name="txtname" placeholder="Username" required>
                         </div>
+
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input class="form-control" type="text" name="txtemail" placeholder="Email" required>
+                        </div>
                     </form>
                 </div>
                 <!-- Users Form End -->
