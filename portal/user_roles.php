@@ -62,6 +62,16 @@
                             <label>Email</label>
                             <input class="form-control" type="text" name="txtemail" placeholder="Email" required>
                         </div>
+
+                        <div class="clearfix">
+                            <div class="pull-left">
+                                <p class="mb-30 font-14"></p>
+                            </div>
+                            <div class="pull-right">
+                                <button class="btn btn-success" type="submit" name="btnsearch">Search</button>
+                                <button class="btn btn-danger" type="reset" name="btncancel">Cancel</button>
+                            </div>
+                        </div>
                     </form>
                 </div>
                 <!-- Users Form End -->
