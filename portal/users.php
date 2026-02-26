@@ -55,6 +55,16 @@
                     <form action="users.php" method="post">
                         <input type="hidden" name="txtUID" value="<?php echo AutoID('users', 'UsersID', 'UID-', 4) ?>">
                         
+
+                        <div class="clearfix">
+                            <div class="pull-left">
+                                <p class="mb-30 font-14"></p>
+                            </div>
+                            <div class="pull-right">
+                                <button class="btn btn-success" type="submit" name="btnregister">Register</button>
+                                <button class="btn btn-danger" type="reset" name="btncancel">Cancel</button>
+                            </div>
+                        </div>
                     </form>
                 </div>
                 <!-- Users Form End -->
