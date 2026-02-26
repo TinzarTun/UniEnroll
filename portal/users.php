@@ -69,6 +69,11 @@
                             <input class="form-control" type="password" name="txtpassword" placeholder="Password" required>
                         </div>
 
+                        <div class="form-group">
+                            <label>Retype Password</label>
+                            <input class="form-control" type="password" name="txtrepassword" placeholder="Password" required>
+                        </div>
+
                         <div class="clearfix">
                             <div class="pull-left">
                                 <p class="mb-30 font-14"></p>
